@@ -1,11 +1,13 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio 14
-VisualStudioVersion = 14.0.25420.1
+# Visual Studio Version 18
+VisualStudioVersion = 18.13.12514.329 stable
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "w4cashSig", "w4cashSig.csproj", "{E0CFB4FA-B9C4-42B4-8EB3-41DAE46462BC}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "w4cashSig", "w4cashSig\w4cashSig.csproj", "{E0CFB4FA-B9C4-42B4-8EB3-41DAE46462BC}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Registrierkasse", "..\Registrierkasse\Registrierkasse.csproj", "{36FDE18C-6D25-4315-BDAC-BF0B315F9FD3}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Registrierkasse", "Registrierkasse\Registrierkasse.csproj", "{36FDE18C-6D25-4315-BDAC-BF0B315F9FD3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "w4cashSigTest", "w4cashSigTest\w4cashSigTest.csproj", "{3E6D0F66-4CB2-A5A1-B44A-0C52C4872F1C}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -21,6 +23,10 @@ Global
 		{36FDE18C-6D25-4315-BDAC-BF0B315F9FD3}.Debug|x86.Build.0 = Debug|x86
 		{36FDE18C-6D25-4315-BDAC-BF0B315F9FD3}.Release|x86.ActiveCfg = Release|x86
 		{36FDE18C-6D25-4315-BDAC-BF0B315F9FD3}.Release|x86.Build.0 = Release|x86
+		{3E6D0F66-4CB2-A5A1-B44A-0C52C4872F1C}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{3E6D0F66-4CB2-A5A1-B44A-0C52C4872F1C}.Debug|x86.Build.0 = Debug|Any CPU
+		{3E6D0F66-4CB2-A5A1-B44A-0C52C4872F1C}.Release|x86.ActiveCfg = Release|Any CPU
+		{3E6D0F66-4CB2-A5A1-B44A-0C52C4872F1C}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

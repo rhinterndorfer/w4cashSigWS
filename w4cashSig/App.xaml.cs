@@ -1,4 +1,5 @@
-﻿using Registrierkasse;
+﻿using Microsoft.Win32;
+using Registrierkasse;
 using System;
 using System.Collections.Generic;
 using System.Configuration;
@@ -21,10 +22,22 @@ namespace w4cashSig
     {
         private ServiceHost host;
 
+        private static int GetSigPort()
+        {
+            using (RegistryKey key =
+                   Registry.CurrentUser.CreateSubKey(@"Software\w4cash\w4cashSig"))
+            {
+                object value = key.GetValue("Port");
+                return value == null ? 80 : Convert.ToInt32(value);
+            }
+        }
+
+
         private void Application_Startup(object sender, StartupEventArgs e)
         {
             // Check Firewall Rule for inbound HTTP port
-            if (!FirewallHelper.Instance.RuleActive("HTTP in (80)"))
+            int port = GetSigPort();
+            if (!FirewallHelper.Instance.RuleActive($"HTTP in ({port})"))
             {
                 if (!WindowsHelper.RunAsAdministrator())
                 {
@@ -32,7 +45,7 @@ namespace w4cashSig
                     return;
                 }
 
-                FirewallHelper.Instance.RuleInAcceptActivate("HTTP in (80)", new string[] { "80" });
+                FirewallHelper.Instance.RuleInAcceptActivate($"HTTP in ({port})", new string[] { port.ToString() });
             }
 
             StartHost();
@@ -41,7 +54,9 @@ namespace w4cashSig
 
         private void StartHost()
         {
-            Uri baseAddress = new Uri("http://localhost:80/Temporary_Listen_Addresses/w4cashSig");
+            int port = GetSigPort();
+            var baseAddress = new Uri(
+                $"http://localhost:{port}/Temporary_Listen_Addresses/w4cashSig");
 
             // Create the ServiceHost.
             host = new ServiceHost(typeof(Sig), baseAddress);
@@ -64,7 +79,7 @@ namespace w4cashSig
         private void Application_Exit(object sender, ExitEventArgs e)
         {
             // Close the ServiceHost.
-            if(host != null)
+            if (host != null)
                 host.Close();
         }
     }

@@ -8,3 +8,5 @@
 /w4cashSig/obj
 *.suo
 w4cashSig/.vs/
+/publish
+/.vs

@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "dgSpecHash": "zqwBjJ0zu8U=",
+  "success": true,
+  "projectFilePath": "C:\\Work\\Git\\w4cash\\w4cashSigWS\\w4cashSigTest\\w4cashSigTest.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\180108\\.nuget\\packages\\microsoft.bcl.cryptography\\11.0.1\\microsoft.bcl.cryptography.11.0.1.nupkg.sha512",
+    "C:\\Users\\180108\\.nuget\\packages\\microsoft.extensions.objectpool\\10.0.13\\microsoft.extensions.objectpool.10.0.13.nupkg.sha512",
+    "C:\\Users\\180108\\.nuget\\packages\\microsoft.identitymodel.abstractions\\8.23.0\\microsoft.identitymodel.abstractions.8.23.0.nupkg.sha512",
+    "C:\\Users\\180108\\.nuget\\packages\\microsoft.identitymodel.logging\\8.23.0\\microsoft.identitymodel.logging.8.23.0.nupkg.sha512",
+    "C:\\Users\\180108\\.nuget\\packages\\microsoft.identitymodel.protocols.wstrust\\8.23.0\\microsoft.identitymodel.protocols.wstrust.8.23.0.nupkg.sha512",
+    "C:\\Users\\180108\\.nuget\\packages\\microsoft.identitymodel.tokens\\8.23.0\\microsoft.identitymodel.tokens.8.23.0.nupkg.sha512",
+    "C:\\Users\\180108\\.nuget\\packages\\microsoft.identitymodel.tokens.saml\\8.23.0\\microsoft.identitymodel.tokens.saml.8.23.0.nupkg.sha512",
+    "C:\\Users\\180108\\.nuget\\packages\\microsoft.identitymodel.xml\\8.23.0\\microsoft.identitymodel.xml.8.23.0.nupkg.sha512",
+    "C:\\Users\\180108\\.nuget\\packages\\system.security.cryptography.pkcs\\11.0.1\\system.security.cryptography.pkcs.11.0.1.nupkg.sha512",
+    "C:\\Users\\180108\\.nuget\\packages\\system.security.cryptography.xml\\10.0.13\\system.security.cryptography.xml.10.0.13.nupkg.sha512",
+    "C:\\Users\\180108\\.nuget\\packages\\system.servicemodel.duplex\\6.0.0\\system.servicemodel.duplex.6.0.0.nupkg.sha512",
+    "C:\\Users\\180108\\.nuget\\packages\\system.servicemodel.federation\\10.1.0\\system.servicemodel.federation.10.1.0.nupkg.sha512",
+    "C:\\Users\\180108\\.nuget\\packages\\system.servicemodel.http\\10.1.0\\system.servicemodel.http.10.1.0.nupkg.sha512",
+    "C:\\Users\\180108\\.nuget\\packages\\system.servicemodel.netframingbase\\10.1.0\\system.servicemodel.netframingbase.10.1.0.nupkg.sha512",
+    "C:\\Users\\180108\\.nuget\\packages\\system.servicemodel.nettcp\\10.1.0\\system.servicemodel.nettcp.10.1.0.nupkg.sha512",
+    "C:\\Users\\180108\\.nuget\\packages\\system.servicemodel.primitives\\10.1.0\\system.servicemodel.primitives.10.1.0.nupkg.sha512",
+    "C:\\Users\\180108\\.nuget\\packages\\system.servicemodel.security\\6.0.0\\system.servicemodel.security.6.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
